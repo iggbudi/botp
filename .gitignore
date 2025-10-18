@@ -1,0 +1,16 @@
+.DS_Store
+bin/
+build/
+vendor/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.env
+*.env.*
+botp
+botp.exe
+*.exe
+*.dll
+*.so
+*.dylib
